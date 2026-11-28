@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![Burp Suite](https://ytcards.demolab.com/?id=mc8kEYqyoo4&title=Burp+Suite&lang=en&timestamp=1795802426&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Burp Suite")](https://www.youtube.com/shorts/mc8kEYqyoo4)
+[![Burp Suite](https://ytcards.demolab.com/?id=ULUdd5nTj30&title=Burp+Suite&lang=en&timestamp=1795802409&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Burp Suite")](https://www.youtube.com/shorts/ULUdd5nTj30)
 [![شو يعني Brute Force؟ هجوم القوة الغاشمة](https://ytcards.demolab.com/?id=D4ssHvUyOU4&title=%D8%B4%D9%88+%D9%8A%D8%B9%D9%86%D9%8A+Brute+Force%D8%9F+%D9%87%D8%AC%D9%88%D9%85+%D8%A7%D9%84%D9%82%D9%88%D8%A9+%D8%A7%D9%84%D8%BA%D8%A7%D8%B4%D9%85%D8%A9&lang=en&timestamp=1795292583&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "شو يعني Brute Force؟ هجوم القوة الغاشمة")](https://www.youtube.com/shorts/D4ssHvUyOU4)
-[![Backpropagation](https://ytcards.demolab.com/?id=Iy4DeExqOD8&title=Backpropagation&lang=en&timestamp=1795024219&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Backpropagation")](https://www.youtube.com/shorts/Iy4DeExqOD8)
-[![cmd](https://ytcards.demolab.com/?id=Or_lJFDIeQY&title=cmd&lang=en&timestamp=1794948312&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "cmd")](https://www.youtube.com/shorts/Or_lJFDIeQY)
 <!-- END YOUTUBE-CARDS -->
 
 
