@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![gpu](https://ytcards.demolab.com/?id=kLupM8QLDK4&title=gpu&lang=en&timestamp=1796245230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "gpu")](https://www.youtube.com/shorts/kLupM8QLDK4)
+[![تبا لكلود](https://ytcards.demolab.com/?id=avaKhrLS9qk&title=%D8%AA%D8%A8%D8%A7+%D9%84%D9%83%D9%84%D9%88%D8%AF&lang=en&timestamp=1796245200&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "تبا لكلود")](https://www.youtube.com/shorts/avaKhrLS9qk)
 [![تاريخ ولادة الذكاء الاصطناعي](https://ytcards.demolab.com/?id=UjZtg0-0_mA&title=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE+%D9%88%D9%84%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A&lang=en&timestamp=1796158834&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "تاريخ ولادة الذكاء الاصطناعي")](https://www.youtube.com/shorts/UjZtg0-0_mA)
-[![Docker بـ٤٥ ثانية: انقل تطبيقك مع بيئته #برمجة](https://ytcards.demolab.com/?id=P4FdcICVmRk&title=Docker+%D8%A8%D9%80%D9%A4%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%3A+%D8%A7%D9%86%D9%82%D9%84+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%83+%D9%85%D8%B9+%D8%A8%D9%8A%D8%A6%D8%AA%D9%87+%23%D8%A8%D8%B1%D9%85%D8%AC%D8%A9&lang=en&timestamp=1796146204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Docker بـ٤٥ ثانية: انقل تطبيقك مع بيئته #برمجة")](https://www.youtube.com/shorts/P4FdcICVmRk)
-[![Burp Suite](https://ytcards.demolab.com/?id=mc8kEYqyoo4&title=Burp+Suite&lang=en&timestamp=1795802426&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Burp Suite")](https://www.youtube.com/shorts/mc8kEYqyoo4)
 <!-- END YOUTUBE-CARDS -->
 
 
