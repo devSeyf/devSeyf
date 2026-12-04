@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![si](https://ytcards.demolab.com/?id=-PzeHohiQWg&title=si&lang=en&timestamp=1796418039&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "si")](https://www.youtube.com/shorts/-PzeHohiQWg)
 [![اليوم اللي الذكاء الاصطناعي هزم أذكى البشر في برنامج مسابقات](https://ytcards.demolab.com/?id=Qz3VOCegtVs&title=%D8%A7%D9%84%D9%8A%D9%88%D9%85+%D8%A7%D9%84%D9%84%D9%8A+%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+%D9%87%D8%B2%D9%85+%D8%A3%D8%B0%D9%83%D9%89+%D8%A7%D9%84%D8%A8%D8%B4%D8%B1+%D9%81%D9%8A+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC+%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA&lang=en&timestamp=1796331607&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "اليوم اللي الذكاء الاصطناعي هزم أذكى البشر في برنامج مسابقات")](https://www.youtube.com/shorts/Qz3VOCegtVs)
 [![gpu](https://ytcards.demolab.com/?id=kLupM8QLDK4&title=gpu&lang=en&timestamp=1796245230&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "gpu")](https://www.youtube.com/shorts/kLupM8QLDK4)
-[![تبا لكلود](https://ytcards.demolab.com/?id=avaKhrLS9qk&title=%D8%AA%D8%A8%D8%A7+%D9%84%D9%83%D9%84%D9%88%D8%AF&lang=en&timestamp=1796245200&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "تبا لكلود")](https://www.youtube.com/shorts/avaKhrLS9qk)
 <!-- END YOUTUBE-CARDS -->
 
 
