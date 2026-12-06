@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![ALVINN: السيارة اللي تعلّمت تسوق من مراقبة الإنسان](https://ytcards.demolab.com/?id=8AxIM8gtcXM&title=ALVINN%3A+%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%AA%D8%B9%D9%84%D9%91%D9%85%D8%AA+%D8%AA%D8%B3%D9%88%D9%82+%D9%85%D9%86+%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9+%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86&lang=en&timestamp=1796590824&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "ALVINN: السيارة اللي تعلّمت تسوق من مراقبة الإنسان")](https://www.youtube.com/shorts/8AxIM8gtcXM)
 [![Apple](https://ytcards.demolab.com/?id=qGZhIpZHnm0&title=Apple&lang=en&timestamp=1796561121&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Apple")](https://www.youtube.com/shorts/qGZhIpZHnm0)
 [![si](https://ytcards.demolab.com/?id=-PzeHohiQWg&title=si&lang=en&timestamp=1796418039&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "si")](https://www.youtube.com/shorts/-PzeHohiQWg)
-[![اليوم اللي الذكاء الاصطناعي هزم أذكى البشر في برنامج مسابقات](https://ytcards.demolab.com/?id=Qz3VOCegtVs&title=%D8%A7%D9%84%D9%8A%D9%88%D9%85+%D8%A7%D9%84%D9%84%D9%8A+%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+%D9%87%D8%B2%D9%85+%D8%A3%D8%B0%D9%83%D9%89+%D8%A7%D9%84%D8%A8%D8%B4%D8%B1+%D9%81%D9%8A+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC+%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA&lang=en&timestamp=1796331607&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "اليوم اللي الذكاء الاصطناعي هزم أذكى البشر في برنامج مسابقات")](https://www.youtube.com/shorts/Qz3VOCegtVs)
 <!-- END YOUTUBE-CARDS -->
 
 
