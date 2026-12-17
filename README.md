@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![cv](https://ytcards.demolab.com/?id=q8eXQTiOhuE&title=cv&lang=en&timestamp=1797454822&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "cv")](https://www.youtube.com/shorts/q8eXQTiOhuE)
+[![cmd](https://ytcards.demolab.com/?id=f4NgfRB9-KA&title=cmd&lang=en&timestamp=1797454818&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "cmd")](https://www.youtube.com/shorts/f4NgfRB9-KA)
 [![البروكسي = الوسيط بينك وبين الإنترنت #Shorts](https://ytcards.demolab.com/?id=YioiBn0Xct4&title=%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%8A+%3D+%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7+%D8%A8%D9%8A%D9%86%D9%83+%D9%88%D8%A8%D9%8A%D9%86+%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA+%23Shorts&lang=en&timestamp=1797368412&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "البروكسي = الوسيط بينك وبين الإنترنت #Shorts")](https://www.youtube.com/shorts/YioiBn0Xct4)
-[![اختصار Tab اللي بيوفّر عليك نص الكتابة بالـ Terminal ⌨️ #Shorts](https://ytcards.demolab.com/?id=Dz0BXJbO0O4&title=%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B1+Tab+%D8%A7%D9%84%D9%84%D9%8A+%D8%A8%D9%8A%D9%88%D9%81%D9%91%D8%B1+%D8%B9%D9%84%D9%8A%D9%83+%D9%86%D8%B5+%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9+%D8%A8%D8%A7%D9%84%D9%80+Terminal+%E2%8C%A8%EF%B8%8F+%23Shorts&lang=en&timestamp=1797368405&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "اختصار Tab اللي بيوفّر عليك نص الكتابة بالـ Terminal ⌨️ #Shorts")](https://www.youtube.com/shorts/Dz0BXJbO0O4)
-[![صناعي ولا اصطناعي؟ الـ AI بيمثّل عليك #Shorts](https://ytcards.demolab.com/?id=zVN8B4ITMLc&title=%D8%B5%D9%86%D8%A7%D8%B9%D9%8A+%D9%88%D9%84%D8%A7+%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%9F+%D8%A7%D9%84%D9%80+AI+%D8%A8%D9%8A%D9%85%D8%AB%D9%91%D9%84+%D8%B9%D9%84%D9%8A%D9%83+%23Shorts&lang=en&timestamp=1797282038&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "صناعي ولا اصطناعي؟ الـ AI بيمثّل عليك #Shorts")](https://www.youtube.com/shorts/zVN8B4ITMLc)
 <!-- END YOUTUBE-CARDS -->
 
 
