@@ -71,9 +71,9 @@
 ##  Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![skydive openai تبا ل](https://ytcards.demolab.com/?id=hPKj_pxux44&title=skydive+openai+%D8%AA%D8%A8%D8%A7+%D9%84&lang=en&timestamp=1797669352&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "skydive openai تبا ل")](https://www.youtube.com/shorts/hPKj_pxux44)
 [![الانتشار العكسي](https://ytcards.demolab.com/?id=3ainFVaXH38&title=%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1+%D8%A7%D9%84%D8%B9%D9%83%D8%B3%D9%8A&lang=en&timestamp=1797541203&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "الانتشار العكسي")](https://www.youtube.com/shorts/3ainFVaXH38)
 [![cv](https://ytcards.demolab.com/?id=q8eXQTiOhuE&title=cv&lang=en&timestamp=1797454822&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "cv")](https://www.youtube.com/shorts/q8eXQTiOhuE)
-[![cmd](https://ytcards.demolab.com/?id=f4NgfRB9-KA&title=cmd&lang=en&timestamp=1797454818&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "cmd")](https://www.youtube.com/shorts/f4NgfRB9-KA)
 <!-- END YOUTUBE-CARDS -->
 
 
